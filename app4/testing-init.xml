@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM="https://testng.org/testng-1.0.dtd">
+<suite name="Init Tests Suite">
+    <test name="Init and Navigation Tests">
+        <groups>
+            <run>
+                <include name="init"/>
+                <include name="navigation"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="com.example.TogoTest"/>
+        </classes>
+    </test>
+</suite>
